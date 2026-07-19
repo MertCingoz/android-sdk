@@ -2,16 +2,18 @@
 
 - [Download](https://developer.android.com/studio#command-line-tools-only) Command line tools only
 - Inspired from [emulator-install-using-avdmanager](https://gist.github.com/mrk-han/66ac1a724456cadf1c93f4218c6060ae)
+- [Android CLI](https://developer.android.com/tools/agents/android-cli)
 
 **Directory Structure**
 ```
 $ANDROID_SDK_ROOT/
 ├── bin/
 ├── build-tools/
-|   └── 36.0.0/
+|   └── 37.0.0/
 ├── cmdline-tools/
 |   └── latest/
 |   |   └── bin/
+|   |       ├── android
 |   |       ├── avdmanager
 |   |       ├── sdkmanager
 |   |       ├── ...
@@ -27,9 +29,9 @@ $ANDROID_SDK_ROOT/
 |   ├─ fastboot
 |   ├─ ...
 |── platforms/
-|   └─ android-36/
+|   └─ android-37.1/
 |── system-images/
-|   └─ android-36/
+|   └─ android-37.1/
 ```
 
 
@@ -41,14 +43,14 @@ bin/download.sh
 source bin/init.sh
 ```
 ```sh
-sdkmanager --list
-sdkmanager --update
+android sdk list --all --all-versions
+android sdk update
 avdmanager list
 ```
 
 - Install packages for Android
 ```sh
-bin/install.sh tv_4k android-36 google_apis_playstore arm64-v8a
+bin/install.sh android-37.1 google_apis_ps16k arm64-v8a
 ```
 
 - Restart adb
@@ -58,10 +60,10 @@ bin/restart.sh
 
 - Start emulator
 ```sh
-bin/start.sh tv_4k
+bin/start.sh android-37.1
 ```
 ```sh
-bin/start.sh tv_4k -no-boot-anim -debug init,metrics -timezone Europe/Warsaw
+bin/start.sh android-37.1 -no-boot-anim -debug init,metrics -timezone Europe/Warsaw
 ```
 
 - Debloat

@@ -3,6 +3,7 @@
 commandlinetools-*_latest.zip
 
 .knownPackages
+.sdk/*
 build-tools/*
 cmdline-tools/*
 emulator/*
