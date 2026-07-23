@@ -70,14 +70,3 @@ bin/start.sh android-37.1 -no-boot-anim -debug init,metrics -timezone Europe/War
 ```sh
 bin/debloat.sh
 ```
-
-- Real Device
-```
-Enable Developer Mode
-Enable Do not use lock screen
-Enable Usb Debugging
-Default Usb configuration = MIDI
-Select Usb configuration = MIDI
-Disable permission monitoring
-You have to disable the PlayProtect from Play Store application, but that's not recommended at all.
-```
