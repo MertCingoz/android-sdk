@@ -1,7 +1,8 @@
 #!/usr/bin/env sh
 set -o errexit -o nounset
 
-platform=mac
+platform=mac_arm64
+#platform=mac_x86_64
 #platform=linux
 #platform=win
 
