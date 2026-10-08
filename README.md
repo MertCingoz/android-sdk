@@ -29,9 +29,9 @@ $ANDROID_SDK_ROOT/
 |   ├─ fastboot
 |   ├─ ...
 |── platforms/
-|   └─ android-37.1/
+|   └─ android-37.2/
 |── system-images/
-|   └─ android-37.1/
+|   └─ android-37.2/
 ```
 
 
@@ -50,7 +50,7 @@ avdmanager list
 
 - Install packages for Android
 ```sh
-bin/install.sh android-37.1 google_apis_ps16k arm64-v8a
+bin/install.sh android-37.2 google_apis_ps16k arm64-v8a
 ```
 
 - Restart adb
@@ -60,10 +60,10 @@ bin/restart.sh
 
 - Start emulator
 ```sh
-bin/start.sh android-37.1
+bin/start.sh android-37.2
 ```
 ```sh
-bin/start.sh android-37.1 -no-boot-anim -debug init,metrics -timezone Europe/Warsaw
+bin/start.sh android-37.2 -no-boot-anim -debug init,metrics -timezone Europe/Warsaw
 ```
 
 - Debloat
